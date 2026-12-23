@@ -1,14 +1,15 @@
 {
+  "spec": 1,
   "name": "Chococooky",
-  "description": "Czcionka Chococooky dla Endcord",
+  "previewText": "Czcionka Chococooky dla Endcord",
   "main": {
-    "ggsans-Normal": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json",
-    "ggsans-Medium": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json",
-    "ggsans-Semibold": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json",
-    "ggsans-Bold": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json",
-    "NotoSans-Normal": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json",
-    "NotoSans-Medium": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json",
-    "NotoSans-Semibold": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json",
-    "NotoSans-Bold": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json"
+    "ggsans-Normal": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/Chococooky.ttf",
+    "ggsans-Medium": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/Chococooky.ttf",
+    "ggsans-Semibold": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/Chococooky.ttf",
+    "ggsans-Bold": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/Chococooky.ttf",
+    "NotoSans-Normal": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/Chococooky.ttf",
+    "NotoSans-Medium": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/Chococooky.ttf",
+    "NotoSans-Semibold": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/Chococooky.ttf",
+    "NotoSans-Bold": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/Chococooky.ttf"
   }
 }
