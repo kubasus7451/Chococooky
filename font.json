@@ -2,13 +2,13 @@
   "name": "Chococooky",
   "description": "Czcionka Chococooky dla Endcord",
   "main": {
-    "ggsans-Normal": "https://githubusercontent.com",
-    "ggsans-Medium": "https://githubusercontent.com",
-    "ggsans-Semibold": "https://githubusercontent.com",
-    "ggsans-Bold": "https://githubusercontent.com",
-    "NotoSans-Normal": "https://githubusercontent.com",
-    "NotoSans-Medium": "https://githubusercontent.com",
-    "NotoSans-Semibold": "https://githubusercontent.com",
-    "NotoSans-Bold": "https://githubusercontent.com"
+    "ggsans-Normal": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json",
+    "ggsans-Medium": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json",
+    "ggsans-Semibold": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json",
+    "ggsans-Bold": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json",
+    "NotoSans-Normal": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json",
+    "NotoSans-Medium": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json",
+    "NotoSans-Semibold": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json",
+    "NotoSans-Bold": "https://raw.githubusercontent.com/kubasus7451/Chococooky/main/font.json"
   }
 }
