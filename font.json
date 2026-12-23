@@ -1,0 +1,14 @@
+{
+  "name": "Chococooky",
+  "description": "Czcionka Chococooky dla Endcord",
+  "main": {
+    "ggsans-Normal": "https://githubusercontent.com",
+    "ggsans-Medium": "https://githubusercontent.com",
+    "ggsans-Semibold": "https://githubusercontent.com",
+    "ggsans-Bold": "https://githubusercontent.com",
+    "NotoSans-Normal": "https://githubusercontent.com",
+    "NotoSans-Medium": "https://githubusercontent.com",
+    "NotoSans-Semibold": "https://githubusercontent.com",
+    "NotoSans-Bold": "https://githubusercontent.com"
+  }
+}
